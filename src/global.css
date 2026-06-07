@@ -1,9 +1,45 @@
-:root {
-  --font-display:
-    Spline Sans, Inter, ui-sans-serif, system-ui, sans-serif, Apple Color Emoji, Segoe UI Emoji,
-    Segoe UI Symbol, Noto Color Emoji;
-  --font-mono:
-    ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, Courier New, monospace;
-  --font-rounded: 'SF Pro Rounded', 'Hiragino Maru Gothic ProN', Meiryo, 'MS PGothic', sans-serif;
-  --font-serif: Georgia, 'Times New Roman', serif;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/preflight.css" layer(base);
+@import "tailwindcss/utilities.css";
+
+@media android {
+  :root {
+    --font-mono: monospace;
+    --font-rounded: normal;
+    --font-serif: serif;
+    --font-sans: normal;
+  }
+}
+
+@media ios {
+  :root {
+    --font-mono: ui-monospace;
+    --font-serif: ui-serif;
+    --font-sans: system-ui;
+    --font-rounded: ui-rounded;
+  }
+}
+
+@layer theme {
+  @theme {
+    --color-primary: #1A1A2E;
+    --color-primary-light: #16213E;
+    --color-accent: #E94560;
+    --color-accent-light: #FF6B6B;
+    --color-black: #0A0A0A;
+    --color-gray-50: #F9F9F8;
+    --color-gray-100: #F0EFEC;
+    --color-gray-200: #E0DEDA;
+    --color-gray-500: #888780;
+    --color-gray-800: #2C2C2A;
+    --color-success: #22C55E;
+    --color-error: #EF4444;
+    --color-warning: #F59E0B;
+    --color-mtn: #FFCB05;
+    --color-telecel: #E30613;
+    --color-airtel: #FF0000;
+    --color-vodafone: #E60000;
+    --color-glo: #006600;
+    --color-etisalat: #00A651;
+  }
 }
